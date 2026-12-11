@@ -1,0 +1,7 @@
+﻿# AI tool use log
+
+Save the complete text of each prompt and assistant response in `ai_logs/` as `prompt_01.md`, `prompt_02.md`, and so on. Keep the table below as an index; do not replace full transcripts with summaries in those files.
+
+| Date | Prompt number | Prompt summary | Full output location | What was used in the code |
+|---|---:|---|---|---|
+| 2026-12-11 | 01 | Scaffold the coursework repository, record environment details, and initialize Git. | `ai_logs/prompt_01.md` (save the full prompt and response here) | Repository structure, documented module stubs, and setup metadata only; no model or optimizer implementation. |

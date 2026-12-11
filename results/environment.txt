@@ -1,0 +1,6 @@
+﻿Python: 3.12.0
+OS: Windows-11-10.0.26300-SP0
+CPU model: Intel64 Family 6 Model 154 Stepping 4, GenuineIntel (Windows PROCESSOR_IDENTIFIER; marketing model unavailable)
+Core count: 8 logical processors
+RAM: 23.68 GiB installed (reported by GlobalMemoryStatusEx)
+Collection date: 2026-12-11
