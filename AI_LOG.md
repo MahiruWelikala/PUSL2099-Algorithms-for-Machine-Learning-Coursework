@@ -5,3 +5,4 @@ Save the complete text of each prompt and assistant response in `ai_logs/` as `p
 | Date | Prompt number | Prompt summary | Full output location | What was used in the code |
 |---|---:|---|---|---|
 | 2026-12-11 | 01 | Scaffold the coursework repository, record environment details, and initialize Git. | `ai_logs/prompt_01.md` (save the full prompt and response here) | Repository structure, documented module stubs, and setup metadata only; no model or optimizer implementation. |
+| 2026-12-12 | 02 | Implement TSP reference solvers, CSV/MDS loader, normalization, step-feature dataset pipeline, data contract, tests, and reference tour plots. | `ai_logs/prompt_02.md` | `src/solvers.py`, `src/data.py`, `tests/test_data.py`, `docs/data_contract.md`, `results/scaler.json`, and figures in `results/figures/`. |
