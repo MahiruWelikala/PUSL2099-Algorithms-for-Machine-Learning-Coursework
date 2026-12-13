@@ -1,0 +1,19 @@
+{
+  "optimizer": "rmsprop",
+  "lr": 0.0003,
+  "model_config": {
+    "hidden": [
+      64,
+      64
+    ],
+    "K": 8,
+    "data_seed": 0
+  },
+  "model_files": [
+    "rmsprop_seed0.npz",
+    "rmsprop_seed1.npz",
+    "rmsprop_seed2.npz",
+    "rmsprop_seed3.npz",
+    "rmsprop_seed4.npz"
+  ]
+}
