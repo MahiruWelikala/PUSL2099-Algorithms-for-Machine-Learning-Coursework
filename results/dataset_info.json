@@ -1,0 +1,56 @@
+{
+  "input_dim": 34,
+  "K": 8,
+  "examples_per_split": {
+    "train": 6456,
+    "val": 1298,
+    "test": 1488
+  },
+  "class_distribution_per_split": {
+    "train": {
+      "0": 5051,
+      "1": 717,
+      "2": 304,
+      "3": 190,
+      "4": 80,
+      "5": 52,
+      "6": 41,
+      "7": 21
+    },
+    "val": {
+      "0": 1029,
+      "1": 129,
+      "2": 64,
+      "3": 35,
+      "4": 23,
+      "5": 6,
+      "6": 5,
+      "7": 7
+    },
+    "test": {
+      "0": 1167,
+      "1": 165,
+      "2": 68,
+      "3": 44,
+      "4": 23,
+      "5": 7,
+      "6": 8,
+      "7": 6
+    }
+  },
+  "skipped_example_count": 52,
+  "scaler_file": "results\\scaler.json",
+  "data_seed": 0,
+  "num_instances": 400,
+  "n_range": [
+    8,
+    40
+  ],
+  "split_instances": {
+    "train": 280,
+    "val": 60,
+    "test": 60
+  },
+  "majority_training_class": 0,
+  "majority_class_baseline_test_accuracy": 0.7842741935483871
+}

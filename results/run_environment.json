@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-12T22:18:20.684776+00:00",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu_model": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "logical_cpu_count": 8,
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "numpy": "2.4.0",
+  "git_commit": "7a48e9b9a9325e83e13c4e3b67dd1e701c4f05ed",
+  "arguments": {
+    "stage": "all",
+    "epochs": 100,
+    "batch_size": 64,
+    "seeds": 5,
+    "sweep_epochs": 30,
+    "sweep_seeds": 2,
+    "hidden": [
+      64,
+      64
+    ],
+    "data_seed": 0,
+    "num_instances": null,
+    "n_min": 8,
+    "n_max": 40,
+    "out_dir": "results",
+    "skip_existing": false,
+    "quick": false
+  }
+}
