@@ -1,0 +1,20 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu_model": "Intel64 Family 6 Model 154 Stepping 4, GenuineIntel",
+  "logical_cores": 8,
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "numpy": "2.4.0",
+  "quick": false,
+  "sizes": [
+    100,
+    200,
+    500,
+    1000,
+    2000,
+    5000,
+    10000,
+    20000,
+    50000,
+    100000
+  ]
+}

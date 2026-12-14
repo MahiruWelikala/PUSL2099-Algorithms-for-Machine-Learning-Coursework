@@ -1,0 +1,137 @@
+{
+  "mlp_mean": 993.4364,
+  "mlp_min": 902.18,
+  "mlp_max": 1228.79,
+  "nearest_neighbour": 991.46,
+  "two_opt_reference": 831.6400000000001,
+  "mlp_gap_to_nn": 0.0019934238395901117,
+  "mlp_gap_to_2opt": 0.19455100764753971,
+  "nearest_neighbour_gap_to_2opt": 0.19217449858111674,
+  "mlp_models": [
+    {
+      "optimizer": "sgd",
+      "seed": 0,
+      "length": 988.32
+    },
+    {
+      "optimizer": "sgd",
+      "seed": 1,
+      "length": 985.7500000000001
+    },
+    {
+      "optimizer": "sgd",
+      "seed": 2,
+      "length": 1008.2199999999999
+    },
+    {
+      "optimizer": "sgd",
+      "seed": 3,
+      "length": 978.05
+    },
+    {
+      "optimizer": "sgd",
+      "seed": 4,
+      "length": 968.9700000000001
+    },
+    {
+      "optimizer": "momentum",
+      "seed": 0,
+      "length": 1228.79
+    },
+    {
+      "optimizer": "momentum",
+      "seed": 1,
+      "length": 1108.2699999999998
+    },
+    {
+      "optimizer": "momentum",
+      "seed": 2,
+      "length": 973.1400000000002
+    },
+    {
+      "optimizer": "momentum",
+      "seed": 3,
+      "length": 1002.1800000000001
+    },
+    {
+      "optimizer": "momentum",
+      "seed": 4,
+      "length": 1015.1999999999999
+    },
+    {
+      "optimizer": "rmsprop",
+      "seed": 0,
+      "length": 1029.1599999999999
+    },
+    {
+      "optimizer": "rmsprop",
+      "seed": 1,
+      "length": 1028.28
+    },
+    {
+      "optimizer": "rmsprop",
+      "seed": 2,
+      "length": 928.3699999999999
+    },
+    {
+      "optimizer": "rmsprop",
+      "seed": 3,
+      "length": 934.03
+    },
+    {
+      "optimizer": "rmsprop",
+      "seed": 4,
+      "length": 968.2400000000001
+    },
+    {
+      "optimizer": "adagrad",
+      "seed": 0,
+      "length": 1058.54
+    },
+    {
+      "optimizer": "adagrad",
+      "seed": 1,
+      "length": 902.18
+    },
+    {
+      "optimizer": "adagrad",
+      "seed": 2,
+      "length": 956.1200000000001
+    },
+    {
+      "optimizer": "adagrad",
+      "seed": 3,
+      "length": 946.7300000000001
+    },
+    {
+      "optimizer": "adagrad",
+      "seed": 4,
+      "length": 1031.9700000000003
+    },
+    {
+      "optimizer": "adam",
+      "seed": 0,
+      "length": 927.84
+    },
+    {
+      "optimizer": "adam",
+      "seed": 1,
+      "length": 958.9299999999998
+    },
+    {
+      "optimizer": "adam",
+      "seed": 2,
+      "length": 981.84
+    },
+    {
+      "optimizer": "adam",
+      "seed": 3,
+      "length": 914.2
+    },
+    {
+      "optimizer": "adam",
+      "seed": 4,
+      "length": 1012.5900000000001
+    }
+  ]
+}
