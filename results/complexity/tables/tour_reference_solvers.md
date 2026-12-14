@@ -1,0 +1,12 @@
+| experiment | varied_value | repeats | median_s | q25_s | q75_s | solver | capped |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| reference_solver | 20 | 30 | 4.769999941345304e-05 | 4.720001015812159e-05 | 4.847499440074898e-05 | nearest_neighbour | False |
+| reference_solver | 20 | 30 | 0.0002348499983781 | 0.0002327499969396 | 0.0002381749982305 | nearest_neighbour_plus_2opt | False |
+| reference_solver | 50 | 30 | 0.0001346499993815 | 0.0001341000024694 | 0.0001369000056001 | nearest_neighbour | False |
+| reference_solver | 50 | 30 | 0.0018545499988249 | 0.0017686500068521 | 0.0018693000019993 | nearest_neighbour_plus_2opt | False |
+| reference_solver | 100 | 30 | 0.0003367999961483 | 0.0003305000100226 | 0.0003441750013735 | nearest_neighbour | False |
+| reference_solver | 100 | 30 | 0.0086830500003998 | 0.0083215749909868 | 0.009104525004659 | nearest_neighbour_plus_2opt | False |
+| reference_solver | 200 | 30 | 0.0009891500085359 | 0.000971474990365 | 0.0010114249998878 | nearest_neighbour | False |
+| reference_solver | 200 | 30 | 0.0430408999964129 | 0.0417925500078126 | 0.0439533749995462 | nearest_neighbour_plus_2opt | False |
+| reference_solver | 400 | 30 | 0.0044451499998103 | 0.0043714500025089 | 0.0048945999951683 | nearest_neighbour | False |
+| reference_solver | 400 | 30 | 0.1825887000086368 | 0.1791920249997929 | 0.1899025249949772 | nearest_neighbour_plus_2opt | False |
