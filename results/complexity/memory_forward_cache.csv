@@ -1,0 +1,14 @@
+experiment,varied_value,batch_size,repeats,median_s,q25_s,q75_s,measured_unique_bytes,formula_bytes,ratio_measured_to_formula,tracemalloc_current_delta_bytes,tracemalloc_peak_delta_bytes,cache_keys
+forward_cache,1,1,1,,,,2384,2384,1.0,3786,4788,A0;Z1;A1;Z2;A2;Z3;A3
+forward_cache,2,2,1,,,,4768,4768,1.0,5994,7486,A0;Z1;A1;Z2;A2;Z3;A3
+forward_cache,4,4,1,,,,9536,9536,1.0,10026,12478,A0;Z1;A1;Z2;A2;Z3;A3
+forward_cache,8,8,1,,,,19072,19072,1.0,18474,22718,A0;Z1;A1;Z2;A2;Z3;A3
+forward_cache,16,16,1,,,,38144,38144,1.0,35370,43198,A0;Z1;A1;Z2;A2;Z3;A3
+forward_cache,32,32,1,,,,76288,76288,1.0,69162,84158,A0;Z1;A1;Z2;A2;Z3;A3
+forward_cache,64,64,1,,,,152576,152576,1.0,136746,166078,A0;Z1;A1;Z2;A2;Z3;A3
+forward_cache,128,128,1,,,,305152,305152,1.0,271914,329918,A0;Z1;A1;Z2;A2;Z3;A3
+forward_cache,256,256,1,,,,610304,610304,1.0,542250,592062,A0;Z1;A1;Z2;A2;Z3;A3
+forward_cache,512,512,1,,,,1220608,1220608,1.0,1082922,1149396,A0;Z1;A1;Z2;A2;Z3;A3
+forward_cache,1024,1024,1,,,,2441216,2441216,1.0,2164266,2296276,A0;Z1;A1;Z2;A2;Z3;A3
+forward_cache,2048,2048,1,,,,4882432,4882432,1.0,4326954,4524500,A0;Z1;A1;Z2;A2;Z3;A3
+forward_cache,4096,4096,1,,,,9764864,9764864,1.0,8652330,8980948,A0;Z1;A1;Z2;A2;Z3;A3
